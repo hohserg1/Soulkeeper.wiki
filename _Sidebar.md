@@ -1,2 +1,3 @@
 ## Navigation
-+ [Home](../Home.md)
++ [Home](../wiki/Home)
++ [Lol](../wiki/Lol)
