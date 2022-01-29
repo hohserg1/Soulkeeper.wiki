@@ -1,1 +1,1 @@
-Welcome to the Soulkeeper wiki!
+Home
